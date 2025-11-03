@@ -152,15 +152,6 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\containers\source\analyze_container.cpp">
-      <Filter>Source Files\containers</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\containers\source\analyze_str.cpp">
-      <Filter>Source Files\containers</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\containers\source\analyze_tech_mem.cpp">
-      <Filter>Source Files\containers</Filter>
-    </ClCompile>
     <ClCompile Include="..\..\containers\source\batch_runner.cpp">
       <Filter>Source Files\containers</Filter>
     </ClCompile>
@@ -467,12 +458,6 @@
     <ClCompile Include="..\..\technologies\source\vintage_production_state.cpp">
       <Filter>Source Files\technology</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\util\base\source\atom.cpp">
-      <Filter>Source Files\util\base</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\util\base\source\atom_registry.cpp">
-      <Filter>Source Files\util\base</Filter>
-    </ClCompile>
     <ClCompile Include="..\..\util\base\source\calibrate_resource_visitor.cpp">
       <Filter>Source Files\util\base</Filter>
     </ClCompile>
@@ -483,9 +468,6 @@
       <Filter>Source Files\util\base</Filter>
     </ClCompile>
     <ClCompile Include="..\..\util\base\source\fixed_interpolation_function.cpp">
-      <Filter>Source Files\util\base</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\util\base\source\input_finder.cpp">
       <Filter>Source Files\util\base</Filter>
     </ClCompile>
     <ClCompile Include="..\..\util\base\source\interpolation_rule.cpp">
@@ -946,15 +928,6 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\containers\include\analyze_container.hpp">
-      <Filter>Header Files\containers</Filter>
-    </ClInclude>
-    <ClInclude Include="..\..\containers\include\analyze_str.hpp">
-      <Filter>Header Files\containers</Filter>
-    </ClInclude>
-    <ClInclude Include="..\..\containers\include\analyze_tech_mem.hpp">
-      <Filter>Header Files\containers</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\containers\include\batch_runner.h">
       <Filter>Header Files\containers</Filter>
     </ClInclude>
@@ -1309,12 +1282,6 @@
     <ClInclude Include="..\..\technologies\include\vintage_production_state.h">
       <Filter>Header Files\technologies</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\util\base\include\atom.h">
-      <Filter>Header Files\util\base</Filter>
-    </ClInclude>
-    <ClInclude Include="..\..\util\base\include\atom_registry.h">
-      <Filter>Header Files\util\base</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\util\base\include\auto_file.h">
       <Filter>Header Files\util\base</Filter>
     </ClInclude>
@@ -1343,9 +1310,6 @@
       <Filter>Header Files\util\base</Filter>
     </ClInclude>
     <ClInclude Include="..\..\util\base\include\inamed.h">
-      <Filter>Header Files\util\base</Filter>
-    </ClInclude>
-    <ClInclude Include="..\..\util\base\include\input_finder.h">
       <Filter>Header Files\util\base</Filter>
     </ClInclude>
     <ClInclude Include="..\..\util\base\include\interpolation_rule.h">
