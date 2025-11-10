@@ -1,0 +1,314 @@
+PROPERTY CHANGEtitle
+PROPERTY CHANGEdocument-replaced
+DOCUMENT REPLACED
+PROPERTY CHANGEdocument-replaced
+DOCUMENT REPLACED
+Going to change controls
+About to perform query: collection()/scenario
+About to perform query: distinct-values(collection()/scenario/world/*[@type = 'region']/@name)
+Didn't find builder for detailed land allocation query going to use defaults
+Didn't find builder for detailed historical land allocation query going to use defaults
+Didn't find builder for land allocation by crop query going to use defaults
+Didn't find builder for aggregated land allocation query going to use defaults
+Didn't find builder for aggregated historical land allocation query going to use defaults
+Didn't find builder for land allocation in a specified land use region query going to use defaults
+Didn't find builder for land allocation by crop and water source query going to use defaults
+Didn't find builder for LUC emissions by region query going to use defaults
+Didn't find builder for LUC emissions by LUT query going to use defaults
+Didn't find builder for LUC emissions by LUT in a specified land use region query going to use defaults
+Didn't find builder for vegetative carbon stock by region query going to use defaults
+Didn't find builder for profit rate query going to use defaults
+Didn't find builder for profit rate in a specified land use region query going to use defaults
+Didn't find builder for land leaf shares query going to use defaults
+Didn't find builder for land leaf shares in a specified land use region query going to use defaults
+Didn't find builder for National Account query going to use defaults
+Didn't find builder for Social Accounting Matrix query going to use defaults
+About to perform query: collection()/singleQueryListCache/cache[@id=2007154879]/text()
+Time : 2
+Before Function: 1762775551693
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') ]/world/region[ (@name='USA') ]/*[@type = 'sector' (:collapse:) or @type = 'resource' (:collapse:)](: / *[@type = 'subresource' (: collapse :)] :)//*[((@name='CO2' or @name = 'CO2_FUG'))]/emissions/node()
+In Function: 1762775551694
+After build Tree: 1762775552931
+After Add table: 1762775552931
+Before Function: 1762775558755
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') ]/world/region[ (@name='USA') ]/*[@type = 'sector' (:collapse:) or @type = 'resource' (:collapse:)](: / *[@type = 'subresource' (: collapse :)] :)//*[((@name='CO2' or @name = 'CO2_FUG'))]/emissions/node()
+In Function: 1762775558755
+After build Tree: 1762775561715
+After Add table: 1762775561715
+About to perform query: collection()/singleQueryListCache/cache[@id=-688534275]/text()
+Time : 1
+Before Function: 1762775571243
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') ]/world/climate-model/CO2-concentration/text()
+In Function: 1762775571244
+After build Tree: 1762775571253
+After Add table: 1762775571254
+Before Function: 1762775574939
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') ]/world/climate-model/CO2-concentration/text()
+In Function: 1762775574940
+After build Tree: 1762775574956
+After Add table: 1762775574956
+Before Function: 1762775578956
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') ]/world/climate-model/CO2-concentration/text()
+In Function: 1762775578957
+After build Tree: 1762775578978
+After Add table: 1762775578978
+Before Function: 1762775587555
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/climate-model/CO2-concentration/text()
+In Function: 1762775587556
+After build Tree: 1762775587589
+After Add table: 1762775587589
+About to perform query: collection()/singleQueryListCache/cache[@id=639696155]/text()
+Time : 2
+Before Function: 1762775601460
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/Marketplace/market[true() and contains(@name,'CO2') and ContainedRegion[(child::text() = 'USA') ] ]/price/node()
+In Function: 1762775601460
+After build Tree: 1762775604547
+After Add table: 1762775604547
+About to perform query: collection()/singleQueryListCache/cache[@id=-799862427]/text()
+Time : 1
+Before Function: 1762775621755
+Trying to complete xpath
+Returning xp: CostCurvesInfo/RegionalCostCurvesByPeriod/Curve[ child::title[ (child::text()='USA') ] ]/PointSet/DataPoint/y/text()
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/CostCurvesInfo/RegionalCostCurvesByPeriod/Curve[ child::title[ (child::text()='USA') ] ]/PointSet/DataPoint/y/text()
+In Function: 1762775621756
+About to perform query: collection()/singleQueryListCache/cache[@id=1748354052]/text()
+Time : 1
+Before Function: 1762775628308
+Trying to complete xpath
+Returning xp: CostCurvesInfo/PeriodCostCurves/CostCurves/Curve[ child::title[ (matches(child::text(),'USA')) ] ]/PointSet/DataPoint/x/text()
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/CostCurvesInfo/PeriodCostCurves/CostCurves/Curve[ child::title[ (matches(child::text(),'USA')) ] ]/PointSet/DataPoint/x/text()
+In Function: 1762775628308
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@4385abd0
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@3aa6588f
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@50ff7c95
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@48606038
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@519b865a
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@72411aa9
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@19f18871
+Doing remove because of query/table
+About to perform query: collection()/singleQueryListCache/cache[@id=-1267222294]/text()
+Time : 2
+Before Function: 1762775640052
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/*[@type='sector' (:collapse:) and not(contains(@name, 'water_td'))]//*[@type='input' (:collapse:) and contains(@name,'water_td')
+         and ends-with(@name,'_W')]/demand-physical/node()
+In Function: 1762775640052
+About to perform query: collection()/singleQueryListCache/cache[@id=1057439673]/text()
+Time : 1
+About to perform query: collection()/singleQueryListCache/cache[@id=-990943148]/text()
+Time : 1
+Before Function: 1762775661292
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/*[@type='sector' (:collapse:)]//
+               *[@type='technology' (:collapse:) and not (@name='elect_td_bld')]/
+               *[@type='output' (:collapse:)  and (@name='electricity' or @name='base load generation' or @name='intermediate generation' or 
+               @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld')]/
+               physical-output/node()
+In Function: 1762775661293
+After build Tree: 1762775668922
+After Add table: 1762775668922
+About to perform query: collection()/singleQueryListCache/cache[@id=-2055291129]/text()
+Time : 1
+Before Function: 1762775677355
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/*[@type = 'sector' ]/*[@type='subsector']//*[@type='technology']//
+            CO2/emissions/node()
+In Function: 1762775677356
+After build Tree: 1762775687914
+After Add table: 1762775687922
+About to perform query: collection()/singleQueryListCache/cache[@id=1173430473]/text()
+Time : 1
+About to perform query: collection()/singleQueryListCache/cache[@id=-789746245]/text()
+Time : 2
+Before Function: 1762775697164
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/*[@type='sector' and ((@name='building' or @name='industry' or @name='transportation') or
+            (exists(child::keyword/@final-energy)))]//*[@type='input' (:collapse:) and
+            not(@name='limestone' or @name='process heat cement' or @name='industrial energy use' or
+                @name='industrial feedstocks' or @name='renewable' or contains(@name, 'trn_') or @name='oil-credits')]/
+            demand-physical[@unit='EJ']/node()
+In Function: 1762775697165
+After build Tree: 1762775699304
+After Add table: 1762775699305
+About to perform query: collection()/singleQueryListCache/cache[@id=1184510380]/text()
+Time : 1
+Before Function: 1762775736933
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') ]/world/region[ (@name='USA') ]/*[@type='sector' and (@name='electricity' or @name='base load generation' or 
+               @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld' or @name='elect_td_ind'
+               or @name='elect_td_trn')]/cost/text()
+In Function: 1762775736933
+After build Tree: 1762775736943
+After Add table: 1762775736943
+About to perform query: collection()/singleQueryListCache/cache[@id=35933781]/text()
+Time : 1
+Before Function: 1762775740124
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') ]/world/region[ (@name='USA') ]/*[@type='sector' and (@name='electricity' or @name='base load generation' or 
+               @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld')]//*[@type='subsector']//
+              *[@type='technology' and not(@name='elect_td_bld')]/cost/text()
+In Function: 1762775740125
+After build Tree: 1762775740150
+After Add table: 1762775740151
+About to perform query: collection()/singleQueryListCache/cache[@id=465208302]/text()
+Time : 1
+Before Function: 1762775749876
+About to perform query: 
+                     
+			 	 	 declare function local:append-heirarchy($parent as node(), $append as node()) as node() {
+			 	 		 let $scn := $parent/ancestor::scenario,
+			 			   	  $rgn := $parent/ancestor::region
+			 			   return
+			 			   	  document { element scenario {
+			 			 	  					$scn/@*,
+			 			 						element region {
+			 			 							$rgn/@*,
+			 			 							$append
+			 			 						}
+			 			 	  				}
+			 				}
+			 	 	 };  
+			 	 	 declare function local:get-primary-renewable($outputs as node()*) as node()* {
+			 	 	 unordered { 	
+			 	 	 for $output in $outputs 
+			 	 	 let $new_output :=  
+			 	 	 element input {
+			 	 		 attribute type {'input'},
+			 	 		 attribute name {$output/parent::*/following-sibling::keyword/@primary-renewable},
+			 	 		 element demand-physical {
+			 	 			 attribute vintage {$output/@vintage},
+			 	 			 attribute unit {$output/@unit},
+			 	 			 text { $output }
+			 	 		 }
+			 	 	 },
+			 	 	 $new_root := local:append-heirarchy($output/parent::*/parent::*, $new_output)
+			 	 	 return $new_root//text()
+			 	 	 } 
+			 	 	 };
+			 	 	 declare function local:run-primary-energy($scenarios as xs:string*, $regions as xs:string*, $collection as xs:string*) as node()* { 	
+			 	 	 let $regionsG := if(not($regions[1] = 'Global'))
+			 	 	 		  then $regions
+			 	 	 		  else distinct-values(collection($collection)/scenario/world/*[@type='region']/@name)
+			 	 	 return
+			 	 	 for $scenario in $scenarios, 	    
+			 	 	 $region in $regionsG 	
+			 	 	 let $scenario_split := tokenize($scenario, ' '), 	    
+                     $scenario_name := string-join($scenario_split[position() < last()], ' '),
+			 	 	 $scenario_date := $scenario_split[last()],
+			 	 	 $currTree := collection($collection)/scenario[@name = $scenario_name and @date = $scenario_date]/world/*[@type = 'region' and @name=$region]
+			 	 	 return (: get renewables from electricity :)
+					 	 	 	local:get-primary-renewable($currTree/*[@type='sector' (: collapse :) and (@name='electricity' or @name='base load generation' or @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld' or starts-with(@name,'elec_'))]//keyword[fn:exists(@primary-renewable)]/preceding-sibling::output-primary/physical-output)
+					 		 	| (: get renewables from H2ProdCS :)
+					 	 	 	local:get-primary-renewable($currTree/supplysector[@name='H2 central production'](: /*[@type='subsector' (: collapse :) and fn:not(@name='electrolysis')] :)//keyword[fn:exists(@primary-renewable)]/preceding-sibling::output-primary/physical-output)
+					 	 	 	| (: get renewables from H2ProdDist :)
+					 	 	 	local:get-primary-renewable($currTree/supplysector[@name='H2 forecourt production'](: /*[@type='subsector' (: collapse :) and fn:not(@name='electrolysis')] :)//keyword[fn:exists(@primary-renewable)]/preceding-sibling::output-primary/physical-output)
+					 	 	 	| (: get the primaries :)
+	 	 						$currTree//keyword[fn:exists(@primary-consumption)]/preceding-sibling::input-energy/demand-physical/text()
+                                | (: get traditional biomass :)
+							    $currTree//*[@type='input' and @name='traditional biomass']/demand-physical/node()
+			 	 	 	
+	 	 }; 
+            	 local:run-primary-energy(('Reference 2025-4-11T15:51:50+01:00', 'autom_carbon_tax_inverso_1.xml 2025-5-11T10:47:58+01:00'), ('USA'), ())
+                 
+            
+                
+In Function: 1762775749876
+After build Tree: 1762775751735
+After Add table: 1762775751735
+About to perform query: collection()/singleQueryListCache/cache[@id=1813987042]/text()
+Time : 1
+Before Function: 1762775762772
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') ]/world/region[ (@name='USA') ]/*[@type='sector']/*[@type='subsector']/*[@type='technology']/*[@type='input']/IO-coefficient[@vintage=parent::*/parent::*/@year]/node()
+In Function: 1762775762773
+After build Tree: 1762775766513
+After Add table: 1762775766532
+About to perform query: collection()/singleQueryListCache/cache[@id=2069794658]/text()
+Time : 2
+Before Function: 1762775798893
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') ]/world/region[ (@name='USA') ]/nationalAccount/account[@name = 'GDP']/node()
+In Function: 1762775798893
+After build Tree: 1762775798905
+After Add table: 1762775798905
+Before Function: 1762775814676
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/nationalAccount/account[@name = 'GDP']/node()
+In Function: 1762775814676
+After build Tree: 1762775814718
+After Add table: 1762775814718
+About to perform query: collection()/singleQueryListCache/cache[@id=-2083195275]/text()
+Time : 1
+Before Function: 1762775819973
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/nationalAccount/account[@name = 'gdp-per-capita']/node()
+In Function: 1762775819973
+After build Tree: 1762775820000
+After Add table: 1762775820001
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@5b531333
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@22d5e2c7
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@648a10ff
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@55f5d71a
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@24aafdf0
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@34f0949a
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@6de177ef
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@1f919e07
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@7929dc15
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@145456b7
+Doing remove because of query/table
+About to perform query: collection()/singleQueryListCache/cache[@id=-1477939016]/text()
+Time : 1
+Before Function: 1762775834700
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='USA') ]/nationalAccount[@year>1975]/account/node()
+In Function: 1762775834700
+After build Tree: 1762775834751
+After Add table: 1762775834751
+Before Function: 1762775859069
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/Marketplace/market[true() and contains(@name,'CO2') and ContainedRegion[(child::text() = 'USA') ] ]/price/node()
+In Function: 1762775859069
+After build Tree: 1762775860845
+After Add table: 1762775860845
+Before Function: 1762775866252
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/Marketplace/market[true() and contains(@name,'CO2') and ContainedRegion[(child::text() = 'South America_Northern') ] ]/price/node()
+In Function: 1762775866252
+After build Tree: 1762775868031
+After Add table: 1762775868031
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@79a5533a
+Doing remove because of query/table
+New Table: null
+My Table: ModelInterface.ModelGUI2.tables.TableSorter@27587303
+Doing remove because of query/table
+About to perform query: collection()/singleQueryListCache/cache[@id=-1849958245]/text()
+Time : 2
+Before Function: 1762775876020
+About to perform query: collection()/scenario[ (@name='Reference' and @date='2025-4-11T15:51:50+01:00') or (@name='autom_carbon_tax_progresivo_0.xml' and @date='2025-4-11T16:13:54+01:00') or (@name='autom_carbon_tax_progresivo_1.xml' and @date='2025-4-11T16:54:27+01:00') or (@name='autom_carbon_tax_progresivo_2.xml' and @date='2025-4-11T17:34:21+01:00') or (@name='autom_carbon_tax_progresivo_3.xml' and @date='2025-5-11T09:44:23+01:00') or (@name='autom_carbon_tax_progresivo_4.xml' and @date='2025-5-11T10:05:17+01:00') or (@name='autom_carbon_tax_inverso_0.xml' and @date='2025-5-11T10:27:06+01:00') or (@name='autom_carbon_tax_inverso_1.xml' and @date='2025-5-11T10:47:58+01:00') or (@name='autom_carbon_tax_inverso_2.xml' and @date='2025-5-11T11:08:57+01:00') or (@name='autom_carbon_tax_inverso_3.xml' and @date='2025-5-11T11:30:10+01:00') or (@name='autom_carbon_tax_inverso_4.xml' and @date='2025-5-11T11:51:50+01:00') or (@name='autom_carbon_tax_central_0.xml' and @date='2025-5-11T12:12:27+01:00') or (@name='autom_carbon_tax_central_1.xml' and @date='2025-5-11T12:44:01+01:00') ]/world/region[ (@name='South America_Northern') ]/*[@type = 'sector' ]/*[@type='subsector']/*[@type='technology']//
+            CO2/emissions-sequestered/node()
+In Function: 1762775876021
+After build Tree: 1762775877318
+After Add table: 1762775877318
+Caught the window closing
+Doing remove because of control
+Doing remove because of control
