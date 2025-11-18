@@ -20,7 +20,7 @@
 module_aglu_L121.Carbon_LT <- function(command, ...) {
 
   MODULE_INPUTS <-
-    c(FILE = da,
+    c(FILE = "aglu/SAGE_LT",
       FILE = "aglu/Various_CarbonData_LTsage",
       FILE = "aglu/Various_Tree_C_yield_ratios",
       FILE = "aglu/FAO/FAO_ag_items_PRODSTAT",
