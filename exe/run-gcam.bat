@@ -26,4 +26,4 @@ gcam.exe -C configuration.xml
 
 )
 
-REM pause
+pause

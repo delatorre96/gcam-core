@@ -235,3 +235,21 @@ trn_freight_road,Truck (6-14t),BEV,initial-future-year,20,10,0.122,-0.1,6
 trn_freight_road,Truck (6-15t),BEV,initial-future-year,20,10,0.122,-0.1,6
 trn_freight_road,Truck (6-30t),BEV,initial-future-year,20,10,0.122,-0.1,6
 trn_freight_road,Truck (9-16t),BEV,initial-future-year,20,10,0.122,-0.1,6
+trn_pass_road_LDV_4W,Compact Car,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Large Car,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Large Car and SUV,MORDOR,final-calibration-year,25,11,0.23,-0.1,6
+trn_pass_road_LDV_4W,Light Truck and SUV,MORDOR,final-calibration-year,25,11,0.23,-0.1,6
+trn_pass_road_LDV_4W,Midsize Car,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Mini Car,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Multipurpose Vehicle,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Subcompact Car,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Van,MORDOR,final-calibration-year,25,11,0.218,-0.1,6
+trn_pass_road_LDV_4W,Compact Car,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Large Car,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Large Car and SUV,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Light Truck and SUV,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Midsize Car,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Mini Car,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Multipurpose Vehicle,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Subcompact Car,MORDOR,initial-future-year,25,12,0.193,-0.1,6
+trn_pass_road_LDV_4W,Van,MORDOR,initial-future-year,25,12,0.193,-0.1,6

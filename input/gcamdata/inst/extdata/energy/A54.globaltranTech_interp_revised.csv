@@ -62,3 +62,6 @@ trn_freight,Domestic Ship,Hybrid Liquids,share-weight,final-calibration-year,205
 trn_shipping_intl,International Ship,BEV,share-weight,2030,2075,s-curve,CORE
 trn_shipping_intl,International Ship,FCEV,share-weight,2030,2075,s-curve,CORE
 trn_shipping_intl,International Ship,Hybrid Liquids,share-weight,final-calibration-year,2050,s-curve,CORE
+trn_pass_road_LDV_4W,Car,MORDOR,share-weight,initial-future-year,2030,s-curve,CORE
+trn_pass_road_LDV_4W,Large Car and Truck,MORDOR,share-weight,initial-future-year,2030,s-curve,CORE
+trn_pass_road_LDV_4W,Mini Car,MORDOR,share-weight,initial-future-year,2030,s-curve,CORE
